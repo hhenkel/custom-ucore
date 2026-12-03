@@ -12,7 +12,7 @@ repo_gpgcheck=1
 EOF
 
 # rpm-ostree install netbird systemd-journal-remote
-dnf5 install -y -systemd-journal-remote
+dnf5 install -y systemd-journal-remote
 dnf5 install -y --setopt=tsflags=noscripts netbird
 
 chmod 0600 /etc/sysconfig/netbird
