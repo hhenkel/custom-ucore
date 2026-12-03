@@ -12,6 +12,6 @@ repo_gpgcheck=1
 EOF
 
 # rpm-ostree install netbird systemd-journal-remote
-dnf5 install netbird systemd-journal-remote
+dnf5 install -y netbird systemd-journal-remote
 
 dnf5 clean all
