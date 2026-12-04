@@ -24,5 +24,3 @@ d /var/lib/netbird 0700 root root -
 EOF
 
 systemctl enable netbird.service
-
-dnf5 clean all
